@@ -192,6 +192,7 @@ export using std::sqrt;
 export using std::addressof;
 export using std::as_const;
 export using std::bit_cast;
+export using std::bit_floor;
 export using std::bit_width;
 export using std::byte;
 export using std::construct_at;
@@ -210,6 +211,7 @@ export using std::move_only_function;
 #endif
 export using std::numeric_limits;
 export using std::nullptr_t;
+export using std::popcount;
 export using std::ref;
 export using std::reference_wrapper;
 export using std::round_toward_zero;
