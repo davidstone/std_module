@@ -78,8 +78,6 @@ export using std::in_place_type;
 export using std::in_place_index_t;
 export using std::in_place_index;
 
-export using std::endian;
-
 export using std::bit_and;
 export using std::divides;
 export using std::minus;
@@ -191,7 +189,6 @@ export using std::sqrt;
 
 export using std::addressof;
 export using std::as_const;
-export using std::bit_cast;
 export using std::byte;
 export using std::construct_at;
 export using std::denorm_absent;
@@ -217,8 +214,18 @@ export using std::to_underlying;
 export using std::unique_ptr;
 export using std::unreachable;
 
+export using std::endian;
+
+export using std::bit_cast;
+export using std::bit_ceil;
 export using std::bit_floor;
 export using std::bit_width;
+export using std::byteswap;
+export using std::countl_one;
+export using std::countl_zero;
+export using std::countr_one;
+export using std::countr_zero;
+export using std::has_single_bit;
 export using std::popcount;
 export using std::rotl;
 export using std::rotr;
